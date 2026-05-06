@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Horóscopo Hipólito - Tema del Día</title>
+    <meta
+      name="description"
+      content="Descubre el tema del día y tu resultado según tu signo zodiacal."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div id="floating-h-layer" class="floating-h-layer" aria-hidden="true"></div>
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+
+    <main class="app">
+      <header class="hero">
+        <p class="eyebrow">Astro Hipólito Agencia</p>
+        <h1>Tema Astral del Día</h1>
+        <p id="fecha-actual" class="date-text"></p>
+      </header>
+
+      <section class="topic-card" aria-live="polite">
+        <h2 id="tema-titulo">Cargando tema...</h2>
+        <p id="tema-meta"></p>
+      </section>
+
+      <section class="signs-section">
+        <h3>Elegí tu signo</h3>
+        <div id="grid-signos" class="signs-grid"></div>
+      </section>
+
+      <div class="share-wrap">
+        <button id="btn-whatsapp" class="btn-share" type="button">
+          Compartir en WhatsApp
+        </button>
+      </div>
+    </main>
+
+    <div id="modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+      <div id="modal-overlay" class="modal-overlay"></div>
+      <article class="modal-card">
+        <button id="modal-cerrar" class="modal-close" aria-label="Cerrar resultado">×</button>
+        <p id="modal-signo" class="modal-signo"></p>
+        <h4 id="modal-titulo"></h4>
+        <p id="modal-resultado" class="modal-resultado"></p>
+      </article>
+    </div>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
