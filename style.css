@@ -1,6 +1,6 @@
 :root {
   --bg: #05271b;
-  --bg-soft: #0b3a2a;
+  --bg-soft: #E5D6CE;
   --card: rgba(8, 40, 30, 0.78);
   --card-border: rgba(255, 255, 255, 0.12);
   --text: #f6f7ff;
@@ -11,8 +11,8 @@
 }
 
 @font-face {
-  font-family: "Noka";
-  src: local("Noka");
+  font-family: "Poppins";
+  src: local("Poppins");
   font-display: swap;
 }
 
@@ -42,7 +42,7 @@ body {
 .floating-h {
   position: absolute;
   bottom: -14vh;
-  font-family: "Noka", "Playfair Display", serif;
+  font-family: "Poppins", "Playfair Display", serif;
   font-weight: 700;
   line-height: 1;
   color: rgba(255, 255, 255, 0.95);

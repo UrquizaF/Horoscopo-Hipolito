@@ -39,7 +39,7 @@ function crearAnimacionLetrasH() {
   for (let i = 0; i < cantidad; i += 1) {
     const letra = document.createElement("span");
     const size = 1.2 + Math.random() * 2.8;
-    const duration = 9 + Math.random() * 14;
+    const duration = 6 + Math.random() * 14;
     const delay = Math.random() * 12;
     const left = Math.random() * 100;
     const drift = -60 + Math.random() * 120;
