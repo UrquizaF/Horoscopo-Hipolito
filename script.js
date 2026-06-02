@@ -119,9 +119,16 @@ async function initApp() {
     }
 
     const hoy = new Date();
-    // Genera un numero unico para cada dia (ej: 20240520)
-    const fechaSemilla = hoy.getFullYear() * 10000 + (hoy.getMonth() + 1) * 100 + hoy.getDate();
-    const indiceTema = fechaSemilla % temas.length;
+    // Generamos el índice del tema de forma que hoy (2 de Junio de 2026) comience con el ID: 61,
+    // y los días siguientes continúen rotando de forma circular.
+    const hoySoloFecha = new Date(hoy.getFullYear(), hoy.getMonth(), hoy.getDate());
+    const fechaReferencia = new Date(2026, 5, 2); // 2 de Junio de 2026 (el mes en JS es 0-indexed, por lo que 5 es Junio)
+    const diffTiempo = hoySoloFecha.getTime() - fechaReferencia.getTime();
+    const diffDias = Math.round(diffTiempo / (1000 * 60 * 60 * 24));
+
+    const targetIndex = temas.findIndex(t => t.id === 61);
+    const indiceBase = targetIndex !== -1 ? targetIndex : 0;
+    const indiceTema = ((indiceBase + diffDias) % temas.length + temas.length) % temas.length;
     temaDelDia = temas[indiceTema];
 
     fechaActualEl.textContent = formatearFecha(hoy);
