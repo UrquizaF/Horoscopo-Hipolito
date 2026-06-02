@@ -1,591 +1,952 @@
 [
-    {
-      "id": 1,
-      "titulo": "Qué plato de comida eres según tu signo",
-      "categoria": "comida",
-      "resultados": {
-        "Aries": "Asado con chimichurri",
-        "Tauro": "Pizza con extra queso",
-        "Géminis": "Sushi variado",
-        "Cáncer": "Caldo de pollo casero",
-        "Leo": "Chuletón a la brasa",
-        "Virgo": "Ensalada gourmet con todo medido",
-        "Libra": "Fondue para compartir",
-        "Escorpio": "Tacos al pastor picantes",
-        "Sagitario": "Hamburguesa gigante callejera",
-        "Capricornio": "Estofado hecho a fuego lento",
-        "Acuario": "Wrap vegano de quinoa",
-        "Piscis": "Risotto cremoso de mariscos"
-      }
-    },
-    {
-      "id": 2,
-      "titulo": "Qué villano de película eres según tu signo",
-      "categoria": "entretenimiento",
-      "resultados": {
-        "Aries": "Thanos",
-        "Tauro": "Hannibal Lecter",
-        "Géminis": "Loki",
-        "Cáncer": "Maleficent",
-        "Leo": "Scar",
-        "Virgo": "Amy Dunne",
-        "Libra": "Joker",
-        "Escorpio": "Voldemort",
-        "Sagitario": "El Guasón de Nicholson",
-        "Capricornio": "Jafar",
-        "Acuario": "Ultron",
-        "Piscis": "Ursula"
-      }
-    },
-    {
-      "id": 3,
-      "titulo": "Qué red social eres según tu signo",
-      "categoria": "tecnologia",
-      "resultados": {
-        "Aries": "Twitter/X",
-        "Tauro": "TikTok",
-        "Géminis": "LinkedIn",
-        "Cáncer": "Facebook",
-        "Leo": "Instagram",
-        "Virgo": "Notion",
-        "Libra": "Pinterest",
-        "Escorpio": "Reddit",
-        "Sagitario": "YouTube",
-        "Capricornio": "Excel (es una red social)",
-        "Acuario": "Bluesky",
-        "Piscis": "Tumblr"
-      }
-    },
-    {
-      "id": 4,
-      "titulo": "Qué tipo de viajero eres según tu signo",
-      "categoria": "viajes",
-      "resultados": {
-        "Aries": "Mochilero de aventura",
-        "Tauro": "Resort all inclusive",
-        "Géminis": "Nómade digital sin plan",
-        "Cáncer": "Turista de museos y llorar",
-        "Leo": "Influencer con foto en cada lugar",
-        "Virgo": "Planeador de itinerario con Excel",
-        "Libra": "Viaje en pareja romántico",
-        "Escorpio": "Turismo oscuro y misterioso",
-        "Sagitario": "Camino de Santiago porque sí",
-        "Capricornio": "Crucero organizado con abuelos",
-        "Acuario": "Festival de música en otro continente",
-        "Piscis": "Spa de lujo sin salir del hotel"
-      }
-    },
-    {
-      "id": 5,
-      "titulo": "Qué app eres según tu signo",
-      "categoria": "tecnologia",
-      "resultados": {
-        "Aries": "Duolingo que no te deja en paz",
-        "Tauro": "BeReal",
-        "Géminis": "Notion",
-        "Cáncer": "WhatsApp con 300 mensajes sin leer",
-        "Leo": "Spotify",
-        "Virgo": "Todoist",
-        "Libra": "Pinterest",
-        "Escorpio": "Dark Web Browser",
-        "Sagitario": "Google Maps",
-        "Capricornio": "Excel",
-        "Acuario": "Wikipedia",
-        "Piscis": "Headspace"
-      }
-    },
-    {
-      "id": 6,
-      "titulo": "Qué personaje de The Office eres según tu signo",
-      "categoria": "entretenimiento",
-      "resultados": {
-        "Aries": "Jim Halpert",
-        "Tauro": "Kevin Malone",
-        "Géminis": "Michael Scott",
-        "Cáncer": "Pam Beesly",
-        "Leo": "Andy Bernard",
-        "Virgo": "Dwight Schrute",
-        "Libra": "Ryan Howard",
-        "Escorpio": "Toby Flenderson",
-        "Sagitario": "Darryl Philbin",
-        "Capricornio": "Angela Martin",
-        "Acuario": "Kelly Kapoor",
-        "Piscis": "Phyllis Vance"
-      }
-    },
-    {
-      "id": 7,
-      "titulo": "Qué tipo de pizza eres según tu signo",
-      "categoria": "comida",
-      "resultados": {
-        "Aries": "Pepperoni extra picante",
-        "Tauro": "Cuatro quesos",
-        "Géminis": "Hawaiana sin vergüenza",
-        "Cáncer": "Ananá",
-        "Leo": "Fugazzeta con doble cebolla",
-        "Virgo": "Napolitana con anchoas",
-        "Libra": "Caprichosa con todo",
-        "Escorpio": "Pizza negra de tinta de calamar",
-        "Sagitario": "BBQ con pollo",
-        "Capricornio": "Pizza fría del día anterior",
-        "Acuario": "Pizza vegana experimental",
-        "Piscis": "Pizza de mariscos delicada"
-      }
-    },
-    {
-      "id": 8,
-      "titulo": "Qué error de ortografía eres según tu signo",
-      "categoria": "personalidad",
-      "resultados": {
-        "Aries": "Haber/a ver",
-        "Tauro": "Haya/halla",
-        "Géminis": "Voy a ir vs voy ir",
-        "Cáncer": "'Gracias' sin acento",
-        "Leo": "Porqué/porque/por que/por qué",
-        "Virgo": "Entonces escrito con x",
-        "Libra": "El 'ok' como única respuesta",
-        "Escorpio": "'Así' sin tilde",
-        "Sagitario": "'Sobretodo' sin espacio",
-        "Capricornio": "Punt. al reves",
-        "Acuario": "La coma antes del y",
-        "Piscis": "Puntos suspensivos de 2"
-      }
-    },
-    {
-      "id": 9,
-      "titulo": "Qué destino de vacaciones eres según tu signo",
-      "categoria": "viajes",
-      "resultados": {
-        "Aries": "Patagonia en temporada extrema",
-        "Tauro": "Cancún en todo incluido",
-        "Géminis": "Tokio por primera vez",
-        "Cáncer": "Toscana con vino",
-        "Leo": "Grecia con drama",
-        "Virgo": "Suiza con presupuesto calculado",
-        "Libra": "París en pareja",
-        "Escorpio": "Transylvania turismo oscuro",
-        "Sagitario": "Machu Picchu de mochilero",
-        "Capricornio": "Islandia con itinerario de 6 meses",
-        "Acuario": "Burning Man",
-        "Piscis": "Santorini para llorar de belleza"
-      }
-    },
-    {
-      "id": 10,
-      "titulo": "Qué meme eres según tu signo",
-      "categoria": "entretenimiento",
-      "resultados": {
-        "Aries": "Distracted Boyfriend",
-        "Tauro": "This is Fine (perro en fuego)",
-        "Géminis": "Drake aprobando/desaprobando",
-        "Cáncer": "Hide the Pain Harold",
-        "Leo": "Woman Yelling at Cat",
-        "Virgo": "Guy pointing at head",
-        "Libra": "Two Buttons",
-        "Escorpio": "Put It in My Veins",
-        "Sagitario": "Roll Safe",
-        "Capricornio": "Expanding Brain",
-        "Acuario": "Shrug guy",
-        "Piscis": "Surprised Pikachu"
-      }
-    },
-    {
-      "id": 11,
-      "titulo": "Qué tipo de estudiante eres según tu signo",
-      "categoria": "personalidad",
-      "resultados": {
-        "Aries": "El que estudia la noche antes y pasa",
-        "Tauro": "El que ni va y aprueba igual",
-        "Géminis": "El que fotocopia los apuntes ajenos",
-        "Cáncer": "El que llora antes del parcial",
-        "Leo": "El que hace el trabajo grupal solo",
-        "Virgo": "El que tiene el apunte perfecto subrayado en 4 colores",
-        "Libra": "El que negocia la nota con el profesor",
-        "Escorpio": "El que repasa en el baño antes de entrar",
-        "Sagitario": "El que llegó tarde y entró igual",
-        "Capricornio": "El que organizó el grupo de WhatsApp pero no hizo nada",
-        "Acuario": "El que pregunta si el examen era hoy",
-        "Piscis": "El que sueña con el parcial y en el sueño aprueba"
-      }
-    },
-    {
-      "id": 12,
-      "titulo": "Qué serie de Netflix eres según tu signo",
-      "categoria": "entretenimiento",
-      "resultados": {
-        "Aries": "Squid Game",
-        "Tauro": "Emily in Paris",
-        "Géminis": "Black Mirror",
-        "Cáncer": "Gilmore Girls",
-        "Leo": "Lupin",
-        "Virgo": "Mindhunter",
-        "Libra": "Bridgerton",
-        "Escorpio": "Stranger Things",
-        "Sagitario": "Narcos",
-        "Capricornio": "The Crown",
-        "Acuario": "Dark",
-        "Piscis": "Sex Education"
-      }
-    },
-    {
-      "id": 13,
-      "titulo": "Qué café eres según tu signo",
-      "categoria": "comida",
-      "resultados": {
-        "Aries": "Espresso doble sin azúcar",
-        "Tauro": "Frappé con crema y caramelo",
-        "Géminis": "Cold brew con hielo",
-        "Cáncer": "Té de manzanilla (no toma café)",
-        "Leo": "Cortado con leche entera",
-        "Virgo": "Americano sin leche sin azúcar sin alma",
-        "Libra": "Latte con espuma en forma de hoja",
-        "Escorpio": "Café turco que te lee la borra",
-        "Sagitario": "Café de filtro de viaje",
-        "Capricornio": "Cappuccino a la misma hora exacta",
-        "Acuario": "Matcha latte vegano",
-        "Piscis": "Café con leche y medialunas"
-      }
-    },
-    {
-      "id": 14,
-      "titulo": "Qué animal de zoológico eres según tu signo",
-      "categoria": "personalidad",
-      "resultados": {
-        "Aries": "León",
-        "Tauro": "Hipopótamo",
-        "Géminis": "Mono inquieto",
-        "Cáncer": "Koala dormido",
-        "Leo": "Pavo real",
-        "Virgo": "Pingüino ordenado",
-        "Libra": "Flamenco rosado",
-        "Escorpio": "Serpiente pitón",
-        "Sagitario": "Guepardo en carrera",
-        "Capricornio": "Tortuga de las Galápagos",
-        "Acuario": "Pulpo cerebro de acuario",
-        "Piscis": "Medusa que flota"
-      }
-    },
-    {
-      "id": 15,
-      "titulo": "Qué tipo de mensaje de WhatsApp eres según tu signo",
-      "categoria": "personalidad",
-      "resultados": {
-        "Aries": "Nota de voz de 3 minutos",
-        "Tauro": "El doble tick azul sin responder",
-        "Géminis": "El 'k'",
-        "Cáncer": "El 'jajajajajajajajaja'",
-        "Leo": "El sticker de cualquier cosa",
-        "Virgo": "El 'ok' final de conversación",
-        "Libra": "El '¿podemos hablar?' que genera ansiedad",
-        "Escorpio": "El mensaje a las 3am",
-        "Sagitario": "El 'jefa llegas tarde' replicado por todos",
-        "Capricornio": "El recordatorio del grupo que nadie leyó",
-        "Acuario": "El meme sin contexto",
-        "Piscis": "El audio llorando"
-      }
-    },
-    {
-      "id": 16,
-      "titulo": "Qué canción de Bad Bunny eres según tu signo",
-      "categoria": "entretenimiento",
-      "resultados": {
-        "Aries": "El Apagón",
-        "Tauro": "Tití Me Preguntó",
-        "Géminis": "Callaíta",
-        "Cáncer": "Amorfoda",
-        "Leo": "Neverita",
-        "Virgo": "Un Verano Sin Ti (el álbum entero)",
-        "Libra": "Un Verano Sin Ti (Moscow Mule)",
-        "Escorpio": "La Noche de Anoche",
-        "Sagitario": "Dakiti",
-        "Capricornio": "Si Veo a Tu Mamá",
-        "Acuario": "MÍA",
-        "Piscis": "Yonaguni"
-      }
-    },
-    {
-      "id": 17,
-      "titulo": "Qué tipo de jefe eres según tu signo",
-      "categoria": "personalidad",
-      "resultados": {
-        "Aries": "El que manda audios a las 11pm",
-        "Tauro": "El que trae medialunas el lunes",
-        "Géminis": "El que delega todo sin explicar",
-        "Cáncer": "El que microgestiona con amor",
-        "Leo": "El que hace reuniones que podrían ser un mail",
-        "Virgo": "El que documenta cada decisión en Notion",
-        "Libra": "El que quiere que 'todos sean felices'",
-        "Escorpio": "El que sabe demasiado de todos",
-        "Sagitario": "El que propone retreats todo el tiempo",
-        "Capricornio": "El que nunca da feedback pero sí expectativas",
-        "Acuario": "El que trabaja de forma asíncrona y no aparece",
-        "Piscis": "El que llora en la reunión de fin de año"
-      }
-    },
-    {
-      "id": 18,
-      "titulo": "Qué tipo de borracho eres según tu signo",
-      "categoria": "personalidad",
-      "resultados": {
-        "Aries": "El que quiere pelear con alguien",
-        "Tauro": "El que baila en la mesa",
-        "Géminis": "El que habla con todos como si fueran amigos",
-        "Cáncer": "El que llora por el ex",
-        "Leo": "El que se cree el mejor orador del mundo",
-        "Virgo": "El que da consejos de vida no pedidos",
-        "Libra": "El que quiere que todos estén bien",
-        "Escorpio": "El que desaparece sin avisar",
-        "Sagitario": "El que propone ir a otro bar a las 4am",
-        "Capricornio": "El que se queda dormido en el sillón",
-        "Acuario": "El que hace nuevos amigos y los agrega a LinkedIn",
-        "Piscis": "El que pierde las llaves y las encuentra en su mano"
-      }
-    },
-    {
-      "id": 19,
-      "titulo": "Qué tipo de gym bro eres según tu signo",
-      "categoria": "personalidad",
-      "resultados": {
-        "Aries": "El que gruñe al levantar",
-        "Tauro": "El que va pero mira el celular",
-        "Géminis": "El que cambia rutina cada semana por TikTok",
-        "Cáncer": "El que llora un poco en el casillero",
-        "Leo": "El que sube stories de cada ejercicio",
-        "Virgo": "El que anota todo en una libreta",
-        "Libra": "El que va con el outfit coordenado",
-        "Escorpio": "El que conoce el origen de cada suplemento",
-        "Sagitario": "El que entrena con resaca",
-        "Capricornio": "El que hace el mismo plan hace 5 años",
-        "Acuario": "El que lee sobre fitness pero no va",
-        "Piscis": "El que va, llora, va, llora, va"
-      }
-    },
-    {
-      "id": 20,
-      "titulo": "Qué snack eres según tu signo",
-      "categoria": "comida",
-      "resultados": {
-        "Aries": "Papas fritas con salsa picante",
-        "Tauro": "Pochoclo con manteca y sal",
-        "Géminis": "Sushi de tienda",
-        "Cáncer": "Galletitas de avena con chips de chocolate",
-        "Leo": "Maní caramelizado",
-        "Virgo": "Zanahorias con hummus",
-        "Libra": "Alfajor triple chocolate",
-        "Escorpio": "Doritos negros de edición limitada",
-        "Sagitario": "Palomitas de maíz con todo",
-        "Capricornio": "Fruta cortada con palillos",
-        "Acuario": "Granola en bolsita artesanal",
-        "Piscis": "Helado de palito en invierno"
-      }
-    },
-    {
-      "id": 21,
-      "titulo": "Qué tipo de roommate eres según tu signo",
-      "categoria": "personalidad",
-      "resultados": {
-        "Aries": "El que paga el alquiler tarde pero con buena onda",
-        "Tauro": "El que compra cosas de más y las comparte",
-        "Géminis": "El que roba la comida pero deja notas graciosas",
-        "Cáncer": "El que guarda los sentimientos con tupper",
-        "Leo": "El que pone música alta sin preguntar",
-        "Virgo": "El que tiene el baño organizado con estantes",
-        "Libra": "El que invita gente sin avisar",
-        "Escorpio": "El que cierra la puerta con llave aunque no hay nadie",
-        "Sagitario": "El que tiene horarios de universitario",
-        "Capricornio": "El que hace la limpieza general sin decir nada",
-        "Acuario": "El que pone plantas por todos lados",
-        "Piscis": "El que deja cosas de todos en la pileta y no las lava"
-      }
-    },
-    {
-      "id": 22,
-      "titulo": "Qué dinosaurio eres según tu signo",
-      "categoria": "personalidad",
-      "resultados": {
-        "Aries": "T-Rex (impone respeto)",
-        "Tauro": "Braquiosaurio (grandote tranquilo)",
-        "Géminis": "Velociraptor (inteligente y rápido)",
-        "Cáncer": "Pterodáctilo (vuelo sin plan)",
-        "Leo": "Espinosaurio (drama máximo)",
-        "Virgo": "Triceratops (metódico y con cuernos)",
-        "Libra": "Parasaurolofus (social y llamativo)",
-        "Escorpio": "Anquilosaurio (blindado emocionalmente)",
-        "Sagitario": "Iguanodón (viajero constante)",
-        "Capricornio": "Estegosaurio (clásico e inamovible)",
-        "Acuario": "Archaeopteryx (entre dino y pájaro, raro cool)",
-        "Piscis": "Plesiosaurio (misteriosa criatura del agua)"
-      }
-    },
-    {
-      "id": 23,
-      "titulo": "Qué tipo de ex eres según tu signo",
-      "categoria": "personalidad",
-      "resultados": {
-        "Aries": "El ex que te bloquea y luego te desbloquea",
-        "Tauro": "El ex que te da like a todo en Instagram",
-        "Géminis": "El ex que mandó un 'hola' a las 2am",
-        "Cáncer": "El ex que guarda todas tus fotos",
-        "Leo": "El ex que habla bien de vos con todos",
-        "Virgo": "El ex que organiza las carpetas con tus recuerdos",
-        "Libra": "El ex que te presenta a su nuevo novio/a",
-        "Escorpio": "El ex que aparece en tus sueños 3 años después",
-        "Sagitario": "El ex que te llamó desde el otro continente",
-        "Capricornio": "El ex que nunca te llama pero te piensa a diario",
-        "Acuario": "El ex que fue mejor amigo antes que novio",
-        "Piscis": "El ex del que nunca te pudiste olvidar"
-      }
-    },
-    {
-      "id": 24,
-      "titulo": "Qué aplicación de delivery eres según tu signo",
-      "categoria": "tecnologia",
-      "resultados": {
-        "Aries": "PedidosYa con urgencia",
-        "Tauro": "Rappi con 6 órdenes abiertas",
-        "Géminis": "Glovo con nota especial en cada pedido",
-        "Cáncer": "Mercado Libre con seguimiento hora a hora",
-        "Leo": "Uber Eats con promo activa",
-        "Virgo": "Cooking with excels y fórmulas propias",
-        "Libra": "El delivery de sushi de confianza de siempre",
-        "Escorpio": "El que pide a lugares cerrados a ver si responden",
-        "Sagitario": "El delivery internacional con 30 días de espera",
-        "Capricornio": "El que hace la compra mensual de golpe",
-        "Acuario": "El que pide sin consultar y es perfecto igual",
-        "Piscis": "El que pide algo raro a las 3am y está buenísimo"
-      }
-    },
-    {
-      "id": 25,
-      "titulo": "Qué tipo de contenido subís a redes según tu signo",
-      "categoria": "tecnologia",
-      "resultados": {
-        "Aries": "Opiniones polémicas sin filtro",
-        "Tauro": "Videos de baile que hacen viral",
-        "Géminis": "Memes de nicho que nadie entiende",
-        "Cáncer": "Fotos de comida con iluminación perfecta",
-        "Leo": "Selfies de espejo con buena luz",
-        "Virgo": "Tutoriales ultradetallados de cosas de nicho",
-        "Libra": "Fotos estéticas sin contexto",
-        "Escorpio": "Threads misteriosos de 12 partes",
-        "Sagitario": "Vlogs de viaje en movimiento",
-        "Capricornio": "Análisis financiero en LinkedIn",
-        "Acuario": "Thread filosófico a las 3am",
-        "Piscis": "Fotos de atardeceres con frases de libros"
-      }
-    },
-    {
-      "id": 26,
-      "titulo": "Qué tipo de turista eres según tu signo",
-      "categoria": "viajes",
-      "resultados": {
-        "Aries": "El que llega sin reserva y lo resuelve",
-        "Tauro": "El que se queja del calor pero igual va a la playa",
-        "Géminis": "El que aprende 5 frases en el idioma local",
-        "Cáncer": "El que llora en el aeropuerto de regreso",
-        "Leo": "El que hace mil fotos y no mira nada en vivo",
-        "Virgo": "El que lleva 4 maletas para 3 días",
-        "Libra": "El que conoce gente local y termina en una boda",
-        "Escorpio": "El que visita cementerios por turismo",
-        "Sagitario": "El que llega en moto y sin mapa",
-        "Capricornio": "El que fue a 40 países pero a todos igual",
-        "Acuario": "El que perdió el pasaporte y lo pasó mejor",
-        "Piscis": "El que no quiere irse nunca"
-      }
-    },
-    {
-      "id": 27,
-      "titulo": "Qué tipo de perfil de Tinder eres según tu signo",
-      "categoria": "personalidad",
-      "resultados": {
-        "Aries": "Solo foto de espalda y misterio",
-        "Tauro": "Foto de viaje con elefante en Tailandia",
-        "Géminis": "Bio de 3 idiomas y emojis raros",
-        "Cáncer": "Primera foto con bebé ajeno sin aclarar",
-        "Leo": "Foto de Leo con su perro golden",
-        "Virgo": "Bio con fórmulas algebraicas como chiste",
-        "Libra": "Foto en atardecer de Tulum",
-        "Escorpio": "No tiene foto pero el texto es impresionante",
-        "Sagitario": "Foto en aeropuerto con mochila",
-        "Capricornio": "Foto de boda donde aparece de fondo",
-        "Acuario": "Bio que menciona documentales de Netflix",
-        "Piscis": "Una sola foto muy artística y ya"
-      }
-    },
-    {
-      "id": 28,
-      "titulo": "Qué tipo de terapeuta eres según tu signo",
-      "categoria": "personalidad",
-      "resultados": {
-        "Aries": "El que habla más que el paciente",
-        "Tauro": "El que da consejos directos no pedidos",
-        "Géminis": "El que conecta temas de formas inesperadas",
-        "Cáncer": "El que hace llorar en la primera sesión",
-        "Leo": "El que sube el ego del paciente cada vez",
-        "Virgo": "El que toma notas con letra perfecta",
-        "Libra": "El que equilibra todo con devoluciones suaves",
-        "Escorpio": "El que te pregunta por tu infancia a los 5 minutos",
-        "Sagitario": "El que propone ejercicios de movimiento y aventura",
-        "Capricornio": "El que cita manuales diagnósticos de memoria",
-        "Acuario": "El que experimenta técnicas nuevas cada semana",
-        "Piscis": "El que se emociona con las historias del paciente"
-      }
-    },
-    {
-      "id": 29,
-      "titulo": "Qué tipo de cocina eres según tu signo",
-      "categoria": "comida",
-      "resultados": {
-        "Aries": "Asador experto al carbón",
-        "Tauro": "Delivery addict irredento",
-        "Géminis": "Fusión de 5 culturas sin receta",
-        "Cáncer": "Sopa y mate a cualquier hora",
-        "Leo": "Carne a la parrilla con presentación de restaurante",
-        "Virgo": "Meal prep del domingo con etiquetas",
-        "Libra": "Fondue y quesos para compartir",
-        "Escorpio": "Fermentados caseros y experimentos",
-        "Sagitario": "Cocina callejera de cualquier país",
-        "Capricornio": "Cocina clásica de abuela sin cambios",
-        "Acuario": "Cocina vegana experimental",
-        "Piscis": "Risotto de tres horas con playlist de jazz"
-      }
-    },
-    {
-      "id": 30,
-      "titulo": "Qué tipo de amigo en el grupo eres según tu signo",
-      "categoria": "personalidad",
-      "resultados": {
-        "Aries": "El que organiza los planes y se enoja si nadie responde",
-        "Tauro": "El que llega tarde a todo pero con buena onda",
-        "Géminis": "El que tiene el dato de dónde ir siempre",
-        "Cáncer": "El que guarda secretos de todos",
-        "Leo": "El que paga la primera ronda y después la cobra",
-        "Virgo": "El que recuerda cumpleaños y trae regalo perfecto",
-        "Libra": "El que media en todas las peleas del grupo",
-        "Escorpio": "El que trae el drama pero también el chisme",
-        "Sagitario": "El que propone irse de viaje a otro país este fin",
-        "Capricornio": "El que no va pero pregunta cómo estuvo",
-        "Acuario": "El que conoce a alguien famoso en cada salida",
-        "Piscis": "El que llora de la risa y contagia a todos"
-      }
-    },
-    {
-      "id": 31,
-      "titulo": "Cuanto % de cara de culo tenes según tu signo",
-      "categoria": "personalidad",
-      "resultados": {
-        "Aries": "1%",
-        "Tauro": "110%",
-        "Géminis": "10%",
-        "Cáncer": "-50% (llora)",
-        "Leo": "90%",
-        "Virgo": "70%",
-        "Libra": "98%",
-        "Escorpio": "60%",
-        "Sagitario": "8%",
-        "Capricornio": "37%",
-        "Acuario": "60%",
-        "Piscis": "99%"
-      }
+  {
+    "id": 1,
+    "titulo": "Qué plato de comida eres según tu signo",
+    "categoria": "comida",
+    "resultados": {
+      "Aries": "Asado con chimichurri",
+      "Tauro": "Pizza con extra queso",
+      "Géminis": "Sushi variado",
+      "Cáncer": "Caldo de pollo casero",
+      "Leo": "Chuletón a la brasa",
+      "Virgo": "Ensalada gourmet con todo medido",
+      "Libra": "Fondue para compartir",
+      "Escorpio": "Tacos al pastor picantes",
+      "Sagitario": "Hamburguesa gigante callejera",
+      "Capricornio": "Estofado hecho a fuego lento",
+      "Acuario": "Wrap vegano de quinoa",
+      "Piscis": "Risotto cremoso de mariscos"
     }
-  ]
+  },
+  {
+    "id": 2,
+    "titulo": "Qué villano de película eres según tu signo",
+    "categoria": "entretenimiento",
+    "resultados": {
+      "Aries": "Thanos",
+      "Tauro": "Hannibal Lecter",
+      "Géminis": "Loki",
+      "Cáncer": "Maleficent",
+      "Leo": "Scar",
+      "Virgo": "Amy Dunne",
+      "Libra": "Joker",
+      "Escorpio": "Voldemort",
+      "Sagitario": "El Guasón de Nicholson",
+      "Capricornio": "Jafar",
+      "Acuario": "Ultron",
+      "Piscis": "Ursula"
+    }
+  },
+  {
+    "id": 3,
+    "titulo": "Qué red social eres según tu signo",
+    "categoria": "tecnologia",
+    "resultados": {
+      "Aries": "Twitter/X",
+      "Tauro": "TikTok",
+      "Géminis": "LinkedIn",
+      "Cáncer": "Facebook",
+      "Leo": "Instagram",
+      "Virgo": "Notion",
+      "Libra": "Pinterest",
+      "Escorpio": "Reddit",
+      "Sagitario": "YouTube",
+      "Capricornio": "Excel (es una red social)",
+      "Acuario": "Bluesky",
+      "Piscis": "Tumblr"
+    }
+  },
+  {
+    "id": 4,
+    "titulo": "Qué tipo de viajero eres según tu signo",
+    "categoria": "viajes",
+    "resultados": {
+      "Aries": "Mochilero de aventura",
+      "Tauro": "Resort all inclusive",
+      "Géminis": "Nómade digital sin plan",
+      "Cáncer": "Turista de museos y llorar",
+      "Leo": "Influencer con foto en cada lugar",
+      "Virgo": "Planeador de itinerario con Excel",
+      "Libra": "Viaje en pareja romántico",
+      "Escorpio": "Turismo oscuro y misterioso",
+      "Sagitario": "Camino de Santiago porque sí",
+      "Capricornio": "Crucero organizado con abuelos",
+      "Acuario": "Festival de música en otro continente",
+      "Piscis": "Spa de lujo sin salir del hotel"
+    }
+  },
+  {
+    "id": 5,
+    "titulo": "Qué app eres según tu signo",
+    "categoria": "tecnologia",
+    "resultados": {
+      "Aries": "Duolingo que no te deja en paz",
+      "Tauro": "BeReal",
+      "Géminis": "Notion",
+      "Cáncer": "WhatsApp con 300 mensajes sin leer",
+      "Leo": "Spotify",
+      "Virgo": "Todoist",
+      "Libra": "Pinterest",
+      "Escorpio": "Dark Web Browser",
+      "Sagitario": "Google Maps",
+      "Capricornio": "Excel",
+      "Acuario": "Wikipedia",
+      "Piscis": "Headspace"
+    }
+  },
+  {
+    "id": 6,
+    "titulo": "Qué personaje de The Office eres según tu signo",
+    "categoria": "entretenimiento",
+    "resultados": {
+      "Aries": "Jim Halpert",
+      "Tauro": "Kevin Malone",
+      "Géminis": "Michael Scott",
+      "Cáncer": "Pam Beesly",
+      "Leo": "Andy Bernard",
+      "Virgo": "Dwight Schrute",
+      "Libra": "Ryan Howard",
+      "Escorpio": "Toby Flenderson",
+      "Sagitario": "Darryl Philbin",
+      "Capricornio": "Angela Martin",
+      "Acuario": "Kelly Kapoor",
+      "Piscis": "Phyllis Vance"
+    }
+  },
+  {
+    "id": 7,
+    "titulo": "Qué tipo de pizza eres según tu signo",
+    "categoria": "comida",
+    "resultados": {
+      "Aries": "Pepperoni extra picante",
+      "Tauro": "Cuatro quesos",
+      "Géminis": "Hawaiana sin vergüenza",
+      "Cáncer": "Ananá",
+      "Leo": "Fugazzeta con doble cebolla",
+      "Virgo": "Napolitana con anchoas",
+      "Libra": "Caprichosa con todo",
+      "Escorpio": "Pizza negra de tinta de calamar",
+      "Sagitario": "BBQ con pollo",
+      "Capricornio": "Pizza fría del día anterior",
+      "Acuario": "Pizza vegana experimental",
+      "Piscis": "Pizza de mariscos delicada"
+    }
+  },
+  {
+    "id": 8,
+    "titulo": "Qué error de ortografía eres según tu signo",
+    "categoria": "personalidad",
+    "resultados": {
+      "Aries": "Haber/a ver",
+      "Tauro": "Haya/halla",
+      "Géminis": "Voy a ir vs voy ir",
+      "Cáncer": "'Gracias' sin acento",
+      "Leo": "Porqué/porque/por que/por qué",
+      "Virgo": "Entonces escrito con x",
+      "Libra": "El 'ok' como única respuesta",
+      "Escorpio": "'Así' sin tilde",
+      "Sagitario": "'Sobretodo' sin espacio",
+      "Capricornio": "Punt. al reves",
+      "Acuario": "La coma antes del y",
+      "Piscis": "Puntos suspensivos de 2"
+    }
+  },
+  {
+    "id": 9,
+    "titulo": "Qué destino de vacaciones eres según tu signo",
+    "categoria": "viajes",
+    "resultados": {
+      "Aries": "Patagonia en temporada extrema",
+      "Tauro": "Cancún en todo incluido",
+      "Géminis": "Tokio por primera vez",
+      "Cáncer": "Toscana con vino",
+      "Leo": "Grecia con drama",
+      "Virgo": "Suiza con presupuesto calculado",
+      "Libra": "París en pareja",
+      "Escorpio": "Transylvania turismo oscuro",
+      "Sagitario": "Machu Picchu de mochilero",
+      "Capricornio": "Islandia con itinerario de 6 meses",
+      "Acuario": "Burning Man",
+      "Piscis": "Santorini para llorar de belleza"
+    }
+  },
+  {
+    "id": 10,
+    "titulo": "Qué meme eres según tu signo",
+    "categoria": "entretenimiento",
+    "resultados": {
+      "Aries": "Distracted Boyfriend",
+      "Tauro": "This is Fine (perro en fuego)",
+      "Géminis": "Drake aprobando/desaprobando",
+      "Cáncer": "Hide the Pain Harold",
+      "Leo": "Woman Yelling at Cat",
+      "Virgo": "Guy pointing at head",
+      "Libra": "Two Buttons",
+      "Escorpio": "Put It in My Veins",
+      "Sagitario": "Roll Safe",
+      "Capricornio": "Expanding Brain",
+      "Acuario": "Shrug guy",
+      "Piscis": "Surprised Pikachu"
+    }
+  },
+  {
+    "id": 11,
+    "titulo": "Qué tipo de estudiante eres según tu signo",
+    "categoria": "personalidad",
+    "resultados": {
+      "Aries": "El que estudia la noche antes y pasa",
+      "Tauro": "El que ni va y aprueba igual",
+      "Géminis": "El que fotocopia los apuntes ajenos",
+      "Cáncer": "El que llora antes del parcial",
+      "Leo": "El que hace el trabajo grupal solo",
+      "Virgo": "El que tiene el apunte perfecto subrayado en 4 colores",
+      "Libra": "El que negocia la nota con el profesor",
+      "Escorpio": "El que repasa en el baño antes de entrar",
+      "Sagitario": "El que llegó tarde y entró igual",
+      "Capricornio": "El que organizó el grupo de WhatsApp pero no hizo nada",
+      "Acuario": "El que pregunta si el examen era hoy",
+      "Piscis": "El que sueña con el parcial y en el sueño aprueba"
+    }
+  },
+  {
+    "id": 12,
+    "titulo": "Qué serie de Netflix eres según tu signo",
+    "categoria": "entretenimiento",
+    "resultados": {
+      "Aries": "Squid Game",
+      "Tauro": "Emily in Paris",
+      "Géminis": "Black Mirror",
+      "Cáncer": "Gilmore Girls",
+      "Leo": "Lupin",
+      "Virgo": "Mindhunter",
+      "Libra": "Bridgerton",
+      "Escorpio": "Stranger Things",
+      "Sagitario": "Narcos",
+      "Capricornio": "The Crown",
+      "Acuario": "Dark",
+      "Piscis": "Sex Education"
+    }
+  },
+  {
+    "id": 13,
+    "titulo": "Qué café eres según tu signo",
+    "categoria": "comida",
+    "resultados": {
+      "Aries": "Espresso doble sin azúcar",
+      "Tauro": "Frappé con crema y caramelo",
+      "Géminis": "Cold brew con hielo",
+      "Cáncer": "Té de manzanilla (no toma café)",
+      "Leo": "Cortado con leche entera",
+      "Virgo": "Americano sin leche sin azúcar sin alma",
+      "Libra": "Latte con espuma en forma de hoja",
+      "Escorpio": "Café turco que te lee la borra",
+      "Sagitario": "Café de filtro de viaje",
+      "Capricornio": "Cappuccino a la misma hora exacta",
+      "Acuario": "Matcha latte vegano",
+      "Piscis": "Café con leche y medialunas"
+    }
+  },
+  {
+    "id": 14,
+    "titulo": "Qué animal de zoológico eres según tu signo",
+    "categoria": "personalidad",
+    "resultados": {
+      "Aries": "León",
+      "Tauro": "Hipopótamo",
+      "Géminis": "Mono inquieto",
+      "Cáncer": "Koala dormido",
+      "Leo": "Pavo real",
+      "Virgo": "Pingüino ordenado",
+      "Libra": "Flamenco rosado",
+      "Escorpio": "Serpiente pitón",
+      "Sagitario": "Guepardo en carrera",
+      "Capricornio": "Tortuga de las Galápagos",
+      "Acuario": "Pulpo cerebro de acuario",
+      "Piscis": "Medusa que flota"
+    }
+  },
+  {
+    "id": 15,
+    "titulo": "Qué tipo de mensaje de WhatsApp eres según tu signo",
+    "categoria": "personalidad",
+    "resultados": {
+      "Aries": "Nota de voz de 3 minutos",
+      "Tauro": "El doble tick azul sin responder",
+      "Géminis": "El 'k'",
+      "Cáncer": "El 'jajajajajajajajaja'",
+      "Leo": "El sticker de cualquier cosa",
+      "Virgo": "El 'ok' final de conversación",
+      "Libra": "El '¿podemos hablar?' que genera ansiedad",
+      "Escorpio": "El mensaje a las 3am",
+      "Sagitario": "El 'jefa llegas tarde' replicado por todos",
+      "Capricornio": "El recordatorio del grupo que nadie leyó",
+      "Acuario": "El meme sin contexto",
+      "Piscis": "El audio llorando"
+    }
+  },
+  {
+    "id": 16,
+    "titulo": "Qué canción de Bad Bunny eres según tu signo",
+    "categoria": "entretenimiento",
+    "resultados": {
+      "Aries": "El Apagón",
+      "Tauro": "Tití Me Preguntó",
+      "Géminis": "Callaíta",
+      "Cáncer": "Amorfoda",
+      "Leo": "Neverita",
+      "Virgo": "Un Verano Sin Ti (el álbum entero)",
+      "Libra": "Un Verano Sin Ti (Moscow Mule)",
+      "Escorpio": "La Noche de Anoche",
+      "Sagitario": "Dakiti",
+      "Capricornio": "Si Veo a Tu Mamá",
+      "Acuario": "MÍA",
+      "Piscis": "Yonaguni"
+    }
+  },
+  {
+    "id": 17,
+    "titulo": "Qué tipo de jefe eres según tu signo",
+    "categoria": "personalidad",
+    "resultados": {
+      "Aries": "El que manda audios a las 11pm",
+      "Tauro": "El que trae medialunas el lunes",
+      "Géminis": "El que delega todo sin explicar",
+      "Cáncer": "El que microgestiona con amor",
+      "Leo": "El que hace reuniones que podrían ser un mail",
+      "Virgo": "El que documenta cada decisión en Notion",
+      "Libra": "El que quiere que 'todos sean felices'",
+      "Escorpio": "El que sabe demasiado de todos",
+      "Sagitario": "El que propone retreats todo el tiempo",
+      "Capricornio": "El que nunca da feedback pero sí expectativas",
+      "Acuario": "El que trabaja de forma asíncrona y no aparece",
+      "Piscis": "El que llora en la reunión de fin de año"
+    }
+  },
+  {
+    "id": 18,
+    "titulo": "Qué tipo de borracho eres según tu signo",
+    "categoria": "personalidad",
+    "resultados": {
+      "Aries": "El que quiere pelear con alguien",
+      "Tauro": "El que baila en la mesa",
+      "Géminis": "El que habla con todos como si fueran amigos",
+      "Cáncer": "El que llora por el ex",
+      "Leo": "El que se cree el mejor orador del mundo",
+      "Virgo": "El que da consejos de vida no pedidos",
+      "Libra": "El que quiere que todos estén bien",
+      "Escorpio": "El que desaparece sin avisar",
+      "Sagitario": "El que propone ir a otro bar a las 4am",
+      "Capricornio": "El que se queda dormido en el sillón",
+      "Acuario": "El que hace nuevos amigos y los agrega a LinkedIn",
+      "Piscis": "El que pierde las llaves y las encuentra en su mano"
+    }
+  },
+  {
+    "id": 19,
+    "titulo": "Qué tipo de gym bro eres según tu signo",
+    "categoria": "personalidad",
+    "resultados": {
+      "Aries": "El que gruñe al levantar",
+      "Tauro": "El que va pero mira el celular",
+      "Géminis": "El que cambia rutina cada semana por TikTok",
+      "Cáncer": "El que llora un poco en el casillero",
+      "Leo": "El que sube stories de cada ejercicio",
+      "Virgo": "El que anota todo en una libreta",
+      "Libra": "El que va con el outfit coordenado",
+      "Escorpio": "El que conoce el origen de cada suplemento",
+      "Sagitario": "El que entrena con resaca",
+      "Capricornio": "El que hace el mismo plan hace 5 años",
+      "Acuario": "El que lee sobre fitness pero no va",
+      "Piscis": "El que va, llora, va, llora, va"
+    }
+  },
+  {
+    "id": 20,
+    "titulo": "Qué snack eres según tu signo",
+    "categoria": "comida",
+    "resultados": {
+      "Aries": "Papas fritas con salsa picante",
+      "Tauro": "Pochoclo con manteca y sal",
+      "Géminis": "Sushi de tienda",
+      "Cáncer": "Galletitas de avena con chips de chocolate",
+      "Leo": "Maní caramelizado",
+      "Virgo": "Zanahorias con hummus",
+      "Libra": "Alfajor triple chocolate",
+      "Escorpio": "Doritos negros de edición limitada",
+      "Sagitario": "Palomitas de maíz con todo",
+      "Capricornio": "Fruta cortada con palillos",
+      "Acuario": "Granola en bolsita artesanal",
+      "Piscis": "Helado de palito en invierno"
+    }
+  },
+  {
+    "id": 21,
+    "titulo": "Qué tipo de roommate eres según tu signo",
+    "categoria": "personalidad",
+    "resultados": {
+      "Aries": "El que paga el alquiler tarde pero con buena onda",
+      "Tauro": "El que compra cosas de más y las comparte",
+      "Géminis": "El que roba la comida pero deja notas graciosas",
+      "Cáncer": "El que guarda los sentimientos con tupper",
+      "Leo": "El que pone música alta sin preguntar",
+      "Virgo": "El que tiene el baño organizado con estantes",
+      "Libra": "El que invita gente sin avisar",
+      "Escorpio": "El que cierra la puerta con llave aunque no hay nadie",
+      "Sagitario": "El que tiene horarios de universitario",
+      "Capricornio": "El que hace la limpieza general sin decir nada",
+      "Acuario": "El que pone plantas por todos lados",
+      "Piscis": "El que deja cosas de todos en la pileta y no las lava"
+    }
+  },
+  {
+    "id": 22,
+    "titulo": "Qué dinosaurio eres según tu signo",
+    "categoria": "personalidad",
+    "resultados": {
+      "Aries": "T-Rex (impone respeto)",
+      "Tauro": "Braquiosaurio (grandote tranquilo)",
+      "Géminis": "Velociraptor (inteligente y rápido)",
+      "Cáncer": "Pterodáctilo (vuelo sin plan)",
+      "Leo": "Espinosaurio (drama máximo)",
+      "Virgo": "Triceratops (metódico y con cuernos)",
+      "Libra": "Parasaurolofus (social y llamativo)",
+      "Escorpio": "Anquilosaurio (blindado emocionalmente)",
+      "Sagitario": "Iguanodón (viajero constante)",
+      "Capricornio": "Estegosaurio (clásico e inamovible)",
+      "Acuario": "Archaeopteryx (entre dino y pájaro, raro cool)",
+      "Piscis": "Plesiosaurio (misteriosa criatura del agua)"
+    }
+  },
+  {
+    "id": 23,
+    "titulo": "Qué tipo de ex eres según tu signo",
+    "categoria": "personalidad",
+    "resultados": {
+      "Aries": "El ex que te bloquea y luego te desbloquea",
+      "Tauro": "El ex que te da like a todo en Instagram",
+      "Géminis": "El ex que mandó un 'hola' a las 2am",
+      "Cáncer": "El ex que guarda todas tus fotos",
+      "Leo": "El ex que habla bien de vos con todos",
+      "Virgo": "El ex que organiza las carpetas con tus recuerdos",
+      "Libra": "El ex que te presenta a su nuevo novio/a",
+      "Escorpio": "El ex que aparece en tus sueños 3 años después",
+      "Sagitario": "El ex que te llamó desde el otro continente",
+      "Capricornio": "El ex que nunca te llama pero te piensa a diario",
+      "Acuario": "El ex que fue mejor amigo antes que novio",
+      "Piscis": "El ex del que nunca te pudiste olvidar"
+    }
+  },
+  {
+    "id": 24,
+    "titulo": "Qué aplicación de delivery eres según tu signo",
+    "categoria": "tecnologia",
+    "resultados": {
+      "Aries": "PedidosYa con urgencia",
+      "Tauro": "Rappi con 6 órdenes abiertas",
+      "Géminis": "Glovo con nota especial en cada pedido",
+      "Cáncer": "Mercado Libre con seguimiento hora a hora",
+      "Leo": "Uber Eats con promo activa",
+      "Virgo": "Cooking with excels y fórmulas propias",
+      "Libra": "El delivery de sushi de confianza de siempre",
+      "Escorpio": "El que pide a lugares cerrados a ver si responden",
+      "Sagitario": "El delivery internacional con 30 días de espera",
+      "Capricornio": "El que hace la compra mensual de golpe",
+      "Acuario": "El que pide sin consultar y es perfecto igual",
+      "Piscis": "El que pide algo raro a las 3am y está buenísimo"
+    }
+  },
+  {
+    "id": 25,
+    "titulo": "Qué tipo de contenido subís a redes según tu signo",
+    "categoria": "tecnologia",
+    "resultados": {
+      "Aries": "Opiniones polémicas sin filtro",
+      "Tauro": "Videos de baile que hacen viral",
+      "Géminis": "Memes de nicho que nadie entiende",
+      "Cáncer": "Fotos de comida con iluminación perfecta",
+      "Leo": "Selfies de espejo con buena luz",
+      "Virgo": "Tutoriales ultradetallados de cosas de nicho",
+      "Libra": "Fotos estéticas sin contexto",
+      "Escorpio": "Threads misteriosos de 12 partes",
+      "Sagitario": "Vlogs de viaje en movimiento",
+      "Capricornio": "Análisis financiero en LinkedIn",
+      "Acuario": "Thread filosófico a las 3am",
+      "Piscis": "Fotos de atardeceres con frases de libros"
+    }
+  },
+  {
+    "id": 26,
+    "titulo": "Qué tipo de turista eres según tu signo",
+    "categoria": "viajes",
+    "resultados": {
+      "Aries": "El que llega sin reserva y lo resuelve",
+      "Tauro": "El que se queja del calor pero igual va a la playa",
+      "Géminis": "El que aprende 5 frases en el idioma local",
+      "Cáncer": "El que llora en el aeropuerto de regreso",
+      "Leo": "El que hace mil fotos y no mira nada en vivo",
+      "Virgo": "El que lleva 4 maletas para 3 días",
+      "Libra": "El que conoce gente local y termina en una boda",
+      "Escorpio": "El que visita cementerios por turismo",
+      "Sagitario": "El que llega en moto y sin mapa",
+      "Capricornio": "El que fue a 40 países pero a todos igual",
+      "Acuario": "El que perdió el pasaporte y lo pasó mejor",
+      "Piscis": "El que no quiere irse nunca"
+    }
+  },
+  {
+    "id": 27,
+    "titulo": "Qué tipo de perfil de Tinder eres según tu signo",
+    "categoria": "personalidad",
+    "resultados": {
+      "Aries": "Solo foto de espalda y misterio",
+      "Tauro": "Foto de viaje con elefante en Tailandia",
+      "Géminis": "Bio de 3 idiomas y emojis raros",
+      "Cáncer": "Primera foto con bebé ajeno sin aclarar",
+      "Leo": "Foto de Leo con su perro golden",
+      "Virgo": "Bio con fórmulas algebraicas como chiste",
+      "Libra": "Foto en atardecer de Tulum",
+      "Escorpio": "No tiene foto pero el texto es impresionante",
+      "Sagitario": "Foto en aeropuerto con mochila",
+      "Capricornio": "Foto de boda donde aparece de fondo",
+      "Acuario": "Bio que menciona documentales de Netflix",
+      "Piscis": "Una sola foto muy artística y ya"
+    }
+  },
+  {
+    "id": 28,
+    "titulo": "Qué tipo de terapeuta eres según tu signo",
+    "categoria": "personalidad",
+    "resultados": {
+      "Aries": "El que habla más que el paciente",
+      "Tauro": "El que da consejos directos no pedidos",
+      "Géminis": "El que conecta temas de formas inesperadas",
+      "Cáncer": "El que hace llorar en la primera sesión",
+      "Leo": "El que sube el ego del paciente cada vez",
+      "Virgo": "El que toma notas con letra perfecta",
+      "Libra": "El que equilibra todo con devoluciones suaves",
+      "Escorpio": "El que te pregunta por tu infancia a los 5 minutos",
+      "Sagitario": "El que propone ejercicios de movimiento y aventura",
+      "Capricornio": "El que cita manuales diagnósticos de memoria",
+      "Acuario": "El que experimenta técnicas nuevas cada semana",
+      "Piscis": "El que se emociona con las historias del paciente"
+    }
+  },
+  {
+    "id": 29,
+    "titulo": "Qué tipo de cocina eres según tu signo",
+    "categoria": "comida",
+    "resultados": {
+      "Aries": "Asador experto al carbón",
+      "Tauro": "Delivery addict irredento",
+      "Géminis": "Fusión de 5 culturas sin receta",
+      "Cáncer": "Sopa y mate a cualquier hora",
+      "Leo": "Carne a la parrilla con presentación de restaurante",
+      "Virgo": "Meal prep del domingo con etiquetas",
+      "Libra": "Fondue y quesos para compartir",
+      "Escorpio": "Fermentados caseros y experimentos",
+      "Sagitario": "Cocina callejera de cualquier país",
+      "Capricornio": "Cocina clásica de abuela sin cambios",
+      "Acuario": "Cocina vegana experimental",
+      "Piscis": "Risotto de tres horas con playlist de jazz"
+    }
+  },
+  {
+    "id": 30,
+    "titulo": "Qué tipo de amigo en el grupo eres según tu signo",
+    "categoria": "personalidad",
+    "resultados": {
+      "Aries": "El que organiza los planes y se enoja si nadie responde",
+      "Tauro": "El que llega tarde a todo pero con buena onda",
+      "Géminis": "El que tiene el dato de dónde ir siempre",
+      "Cáncer": "El que guarda secretos de todos",
+      "Leo": "El que paga la primera ronda y después la cobra",
+      "Virgo": "El que recuerda cumpleaños y trae regalo perfecto",
+      "Libra": "El que media en todas las peleas del grupo",
+      "Escorpio": "El que trae el drama pero también el chisme",
+      "Sagitario": "El que propone irse de viaje a otro país este fin",
+      "Capricornio": "El que no va pero pregunta cómo estuvo",
+      "Acuario": "El que conoce a alguien famoso en cada salida",
+      "Piscis": "El que llora de la risa y contagia a todos"
+    }
+  },
+  {
+    "id": 31,
+    "titulo": "Cuanto % de cara de culo tenes según tu signo",
+    "categoria": "personalidad",
+    "resultados": {
+      "Aries": "1%",
+      "Tauro": "110%",
+      "Géminis": "10%",
+      "Cáncer": "-50% (llora)",
+      "Leo": "90%",
+      "Virgo": "70%",
+      "Libra": "98%",
+      "Escorpio": "60%",
+      "Sagitario": "8%",
+      "Capricornio": "37%",
+      "Acuario": "60%",
+      "Piscis": "99%"
+    }
+  },
+  {
+    "id": 32,
+    "titulo": "Qué tipo de mate eres según tu signo",
+    "categoria": "costumbres",
+    "resultados": {
+      "Aries": "Mate hirviendo que te quema la lengua en el primer sorbo",
+      "Tauro": "Mate con montañita perfecta que no deja que nadie toque",
+      "Géminis": "El que habla con el termo en la mano como micrófono y no lo pasa",
+      "Cáncer": "Mate dulce con cascarita de naranja secada por la abuela",
+      "Leo": "Mate imperial con virola de plata y grabado con sus iniciales",
+      "Virgo": "El que le pasa una servilleta a la bombilla antes de tomar",
+      "Libra": "Mate de silicona de colores, muy estético pero polémico",
+      "Escorpio": "Mate lavado, negro y frío a las 3 AM",
+      "Sagitario": "Mate en vaso de plástico cortado porque perdió el equipo de viaje",
+      "Capricornio": "Yerba de medio kilo exprimida rindiendo hasta las últimas consecuencias",
+      "Acuario": "Mate con yuyos raros y poleo que nadie sabe bien qué son",
+      "Piscis": "El que se olvidó la yerba y termina tomando agua caliente"
+    }
+  },
+  {
+    "id": 33,
+    "titulo": "Qué galletita del surtido Bagley eres",
+    "categoria": "comida",
+    "resultados": {
+      "Aries": "Chocolina (va al frente siempre en todas las chocotortas)",
+      "Tauro": "Merengada (se toma su tiempo y paciencia para separar las tapitas)",
+      "Géminis": "Sonrisa (te mira fijo con cara de loca desde el paquete)",
+      "Cáncer": "Boca de dama (suave, de otra época, te abraza el alma)",
+      "Leo": "Rumba (la que se cree la protagonista indiscutida del surtido)",
+      "Virgo": "Opera (capas perfectamente estructuradas y organizadas)",
+      "Libra": "Anillo (equilibrada, le gusta absolutamente a todo el mundo)",
+      "Escorpio": "Melba (oscura por fuera, intensa por dentro)",
+      "Sagitario": "El paquete entero (un poco de todo, pura aventura e indecisión)",
+      "Capricornio": "Lincoln (clásica, seria, confiable, no falla nunca con manteca)",
+      "Acuario": "Variedad (nadie entiende por qué le gustan a algunos)",
+      "Piscis": "Traviata colada (se rompe en mil pedazos de mirarla nomás)"
+    }
+  },
+  {
+    "id": 34,
+    "titulo": "Qué corte de asado eres",
+    "categoria": "gastronomia",
+    "resultados": {
+      "Aries": "El chinchulín (te descuidás un segundo, te fuiste y se carbonizó)",
+      "Tauro": "El vacío (tarda mil horas en hacerse pero vale cada minuto de espera)",
+      "Géminis": "La morcilla (o la amás con locura o la odiás, no hay punto medio)",
+      "Cáncer": "La provoleta (dura por fuera pero completamente derretida por dentro)",
+      "Leo": "El asado de tira (el centro de atención y el rey de la parrilla)",
+      "Virgo": "El pollo al limón (el único que intenta cuidarse un domingo al mediodía)",
+      "Libra": "El matambrito de cerdo (le cae bien a absolutamente todos los comensales)",
+      "Escorpio": "El chori picante con criolla (te va a hacer sufrir más tarde)",
+      "Sagitario": "El asador (opina de todo desde afuera con un vaso de fernet en la mano)",
+      "Capricornio": "La tira de pan (el trabajador silencioso que rinde y salva cuando hay poca carne)",
+      "Acuario": "El morrón con huevo (la opción vegetariana incomprendida por el resto)",
+      "Piscis": "La molleja (suave, tierna, carísima y vive en una nube de limón)"
+    }
+  },
+  {
+    "id": 35,
+    "titulo": "Qué reacción a un corte de luz en pleno verano eres",
+    "categoria": "cotidiano",
+    "resultados": {
+      "Aries": "Putea a Edesur/Edenor en Twitter a los 2 minutos exactos del corte",
+      "Tauro": "Se come todo el freezer a la madrugada para que no se ponga feo nada",
+      "Géminis": "Sale corriendo a la vereda a chusmear si al vecino de enfrente también se le cortó",
+      "Cáncer": "Llora desconsoladamente porque no guardó el archivo de Excel o el proyecto",
+      "Leo": "Prende 15 velas aromáticas y arranca un vivo de Instagram en la oscuridad",
+      "Virgo": "El único ser humano de la cuadra que tiene linternas con pilas recién compradas",
+      "Libra": "Duda entre salir a quejarse o aprovechar que no hay internet para dormir una siesta",
+      "Escorpio": "Aprovecha la penumbra total para tramar venganzas o asustar a su familia",
+      "Sagitario": "Se toma un bondi a un bar a 40 cuadras que tiene grupo electrógeno y cerveza fría",
+      "Capricornio": "Desenchufa metódicamente cada electrodoméstico de la casa para que no se quemen al volver",
+      "Acuario": "Se emociona y propone jugar a las sombras chinescas con la pared",
+      "Piscis": "Ni se entera del corte de toda la cuadra porque estaba durmiendo desde las 4 PM"
+    }
+  },
+  {
+    "id": 36,
+    "titulo": "Qué excusa para cancelar una juntada a último momento eres",
+    "categoria": "social",
+    "resultados": {
+      "Aries": "'Uh, me re dormí, perdón' (es mentira, está clavado jugando a la PC)",
+      "Tauro": "'Ya pedí empanadas y me puse el pijama de polar, imposible salir'",
+      "Géminis": "'Tengo dos juntadas a la misma hora, veo a cuál llego' (no va a ir a ninguna)",
+      "Cáncer": "'A mi perro lo veo medio triste, no lo puedo dejar solito hoy'",
+      "Leo": "'No me gusta cómo me queda la ropa, es un drama, la estoy pasando mal'",
+      "Virgo": "'Tengo que baldear el patio y limpiar los vidrios, ya me organicé así'",
+      "Libra": "'Es que al final Fede no va, y si no va él, me da cosita ir...'",
+      "Escorpio": "'No tengo ganas.' (cortita, al pie y sin dar mayores explicaciones)",
+      "Sagitario": "'Me surgió un viajecito relámpago a Chascomús con unos primos'",
+      "Capricornio": "'Mañana trabajo muy temprano, gente' (son las 6 de la tarde de un viernes)",
+      "Acuario": "'Mercurio está retrógrado y mi carta astral me recomendó aislamiento'",
+      "Piscis": "'¡Ay! ¡Me re olvidé que era hoy! ¡Juraba que nos juntábamos el sábado!'"
+    }
+  },
+  {
+    "id": 37,
+    "titulo": "Qué clásico de rotisería de barrio eres",
+    "categoria": "comida",
+    "resultados": {
+      "Aries": "Empanada frita de carne cortada a cuchillo que chorrea aceite hirviendo",
+      "Tauro": "Milanesa a la napolitana con fritas para compartir (pero se la come solo en la caja)",
+      "Géminis": "Medio pollo al spiedo con ensalada mixta (clásico bipolar de las rotiserías)",
+      "Cáncer": "Pastel de papa gratinado servido en esa mítica bandeja de aluminio",
+      "Leo": "Torre de panqueques de fiambre (la más vistosa que se roba las miradas de la vitrina)",
+      "Virgo": "Tarta de zapallo y choclo (la opción que finge ser súper sana)",
+      "Libra": "Sándwich de milanesa completo (el equilibrio perfecto de todos los ingredientes)",
+      "Escorpio": "Vitel toné que sobró y venden en pleno julio",
+      "Sagitario": "Porción de papas fritas que llegan frías y húmedas en la cajita de cartón",
+      "Capricornio": "Tortilla de papas babé (la que quedó de ayer y que hoy mágicamente está más rica)",
+      "Acuario": "Lengua a la vinagreta en tupper plástico (solo para entendidos y paladares excéntricos)",
+      "Piscis": "Canelones de verdura ahogados hasta la muerte en salsa blanca y tuco"
+    }
+  },
+  {
+    "id": 38,
+    "titulo": "Qué tipo de factura eres en la docena del domingo",
+    "categoria": "comida",
+    "resultados": {
+      "Aries": "Cañoncito de dulce de leche (te empalaga rápido y fuerte pero siempre querés más)",
+      "Tauro": "Vigilante (el clásico seguro que nunca en la vida te va a decepcionar)",
+      "Géminis": "Medialuna rellena de jamón y queso (jugando a dos puntas entre lo dulce y lo salado)",
+      "Cáncer": "Medialuna de manteca almibarada (suave, tierna, te da un abrazo de hogar)",
+      "Leo": "Bola de fraile con pastelera y azúcar (imposible comerla sin ensuciarte toda la cara y llamar la atención)",
+      "Virgo": "Medialuna de grasa (minimalista, sequita, prolija, sin vueltas)",
+      "Libra": "Palmerita (el equilibrio estético perfecto en la bandeja de cartón)",
+      "Escorpio": "Churro bañado íntegro en chocolate negro (intenso, oscuro y te cae re pesado)",
+      "Sagitario": "Tortita negra (la factura viajera que encontrás en todas las panaderías de ruta del interior)",
+      "Capricornio": "Pan de leche (el trabajador silencioso que rellena el peso de la bolsa de papel)",
+      "Acuario": "Factura con crema pastelera, membrillo y azúcar negra (un Frankenstein incomprendido)",
+      "Piscis": "Churro sin ningún tipo de relleno (se olvidaron de él, pobre, es puro aire y fe ciega)"
+    }
+  },
+  {
+    "id": 39,
+    "titulo": "Qué personaje del grupo de WhatsApp familiar eres",
+    "categoria": "tecnologia",
+    "resultados": {
+      "Aries": "El que manda audios de 5 minutos al hilo gritando y renegando en la calle",
+      "Tauro": "El que no opina nada y solo responde a todo con stickers de gatitos",
+      "Géminis": "El que reenvía fake news y se pelea por política todos los domingos",
+      "Cáncer": "La tía que manda la imagen de Piolín brilloso con 'Buen día grupo bendiciones'",
+      "Leo": "El que sin preguntar le cambia el ícono al grupo por una foto en la que salió bien",
+      "Virgo": "El que corrige los errores de ortografía de la abuela en el grupo",
+      "Libra": "El que pone 'jajaja' de compromiso a todos los chistes para que nadie se ofenda",
+      "Escorpio": "El que tiene los ticks azules desactivados, clava el visto siempre y juzga en silencio",
+      "Sagitario": "El que manda fotos de sus vacaciones en el sur solo para dar envidia en el chat",
+      "Capricornio": "El administrador original del grupo que amenaza con echar gente si mandan cadenas",
+      "Acuario": "El primo colgado que responde un 'feliz cumple' tres semanas después",
+      "Piscis": "El que se confunde de chat y manda 'comprá pan mi amor' al grupo de 30 personas"
+    }
+  },
+  {
+    "id": 40,
+    "titulo": "Qué golosina histórica del kiosco eres",
+    "categoria": "nostalgia",
+    "resultados": {
+      "Aries": "Palitos de la selva (puro azúcar, te dan sobredosis de energía y se pegan a los dientes)",
+      "Tauro": "Alfajor triple de chocolate negro (contundente, clásico y te deja pipón)",
+      "Géminis": "Caramelos Media Hora (te parecen un manjar increíble o los odiás con el alma)",
+      "Cáncer": "Tita (un mimo al corazón nostálgico, puro recuerdo de la niñez)",
+      "Leo": "Ferrero Rocher (envuelto en oro falso, haciéndose el fino en el mostrador del kiosco)",
+      "Virgo": "Pastillas DRF de menta (rectas, frescas, súper prolijas y estructuradas)",
+      "Libra": "Rhodesia (el equilibrio estético perfecto entre las capas de oblea y chocolate)",
+      "Escorpio": "Chupetín Pico Dulce (súper intenso, duradero y te deja toda la lengua teñida de rojo)",
+      "Sagitario": "Naranjú (pura aventura congelada que te corta las comisuras de los labios de a poco)",
+      "Capricornio": "Mantecol (duro de roer en verano, un bloque de cemento, pero no falla nunca jamás)",
+      "Acuario": "Bocadito Holanda (nadie entiende bien cuáles son sus ingredientes pero es un viaje de ida)",
+      "Piscis": "Paragüitas de chocolate (derretido en el envoltorio antes siquiera de intentar abrirlo)"
+    }
+  },
+  {
+    "id": 41,
+    "titulo": "Qué situación en el transporte público argentino eres",
+    "categoria": "cotidiano",
+    "resultados": {
+      "Aries": "El que le toca el timbre al colectivero 4 cuadras antes por pura ansiedad de bajar",
+      "Tauro": "El que se adueña del primer asiento de adelante, se clava los auriculares y no existe el mundo",
+      "Géminis": "El que le da charla de la vida entera al chofer mientras maneja por toda la avenida",
+      "Cáncer": "El alma noble que se levanta y le cede el asiento hasta al que no lo necesita",
+      "Leo": "El que habla por altavoz sin auriculares contando un chisme espectacular que escucha todo el bondi",
+      "Virgo": "El único en todo el país que tiene la SUBE cargada con saldo a favor y saca el boleto exacto",
+      "Libra": "El que prefiere viajar parado desde la terminal para no tener que elegir al lado de quién sentarse",
+      "Escorpio": "El que te fulmina con la peor mirada posible si le rozás la mochila o lo pisás sin querer",
+      "Sagitario": "El que se pasa 15 paradas de largo por venir re colgado mirando la ventana",
+      "Capricornio": "El que se queja bufando en voz alta de que el chofer va muy lento y va a llegar tarde al trabajo",
+      "Acuario": "El desquiciado que abre de par en par la ventanilla en pleno julio para 'renovar las energías'",
+      "Piscis": "El que se duerme a la segunda cuadra, pierde el conocimiento y babea todo el vidrio lateral"
+    }
+  },
+  {
+    "id": 42,
+    "titulo": "Qué fase de la luna eres",
+    "categoria": "espiritual",
+    "resultados": {
+      "Aries": "Luna Menguante (estás con la energía para limpiar todo y empezar de nuevo de golpe)",
+      "Tauro": "Luna Llena (en tu máximo esplendor, comiendo en el restaurante que está de moda)",
+      "Géminis": "Luna Nueva (cambiás de opinión cada 5 minutos y no sabés qué querés realmente)",
+      "Cáncer": "Luna Llena en tu signo (te sentís hypersensible, vulnerable y con ganas de llorar por todo)",
+      "Leo": "Luna Nueva (sos el centro del universo y necesitás que todos te admiren)",
+      "Virgo": "Luna Menguante (querés orden, limpieza y que todo esté en su lugar perfecto)",
+      "Libra": "Luna Llena (buscás el equilibrio en todo y te estresás si hay conflicto)",
+      "Escorpio": "Luna Nueva (tu lado oscuro, misterioso y con ganas de venganza)",
+      "Sagitario": "Luna Llena (te sentís expandido, libre y con ganas de viajar a cualquier lado)",
+      "Capricornio": "Luna Menguante (estás productivo, enfocado y con ganas de trabajar duro)",
+      "Acuario": "Luna Nueva (te sentís original, diferente y con ganas de cambiar el mundo)",
+      "Piscis": "Luna Llena (soñador, intuitivo y conectado con el universo de forma inexplicable)"
+    }
+  },
+  {
+    "id": 43,
+    "titulo": "Qué tipo de helado eres",
+    "categoria": "gastronomia",
+    "resultados": {
+      "Aries": "Helado de limón (ácido, refrescante y directo al punto)",
+      "Tauro": "Helado de dulce de leche (clásico, contundente y te deja satisfecho)",
+      "Géminis": "Helado de dos gustos (cambiante, versátil y nunca te aburrís)",
+      "Cáncer": "Helado de dulce de leche granizado (suave, dulce y con trocitos que te emocionan)",
+      "Leo": "Helado de chocolate con almendras (lujoso, imponente y con clase)",
+      "Virgo": "Helado de frutilla light (fresco, natural y con culpa cero)",
+      "Libra": "Helado de menta granizada (frescura equilibrada con la textura crocante)",
+      "Escorpio": "Helado de sambayón (intenso, con carácter y diferente a todos)",
+      "Sagitario": "Helado de frutos del bosque (exótico, aventurero y con muchos sabores)",
+      "Capricornio": "Helado de americano (el clásico que siempre cumple y no decepciona)",
+      "Acuario": "Helado de pistacho (raro, único y para paladares que buscan algo distinto)",
+      "Piscis": "Helado de crema americana con chispas de chocolate (nostálgico, simple y reconfortante)"
+    }
+  },
+  {
+    "id": 44,
+    "titulo": "Qué personaje de Friends eres",
+    "categoria": "series",
+    "resultados": {
+      "Aries": "Chandler (irónico, sarcástico y siempre con una salida inesperada)",
+      "Tauro": "Joey (amante de la comida, sencillo y fiel a sus amigos)",
+      "Géminis": "Phoebe (peculiar, excéntrica y con una visión única del mundo)",
+      "Cáncer": "Monica (obsesionada con el orden, cariñosa y siempre preocupada por todos)",
+      "Leo": "Rachel (glamorosa, impulsiva y protagonista de sus propias historias)",
+      "Virgo": "Monica (sí, es la más Virgo, obsesiva con la limpieza y organizada)",
+      "Libra": "Rachel (buscando el equilibrio en el amor y en su carrera constantemente)",
+      "Escorpio": "Phoebe ( misteriosa, con un pasado oculto y totalmente impredecible)",
+      "Sagitario": "Joey (aventurero, le encanta comer y explorar cosas nuevas)",
+      "Capricornio": "Ross (serio, algo rígido y obsessed con sus reglas y su trabajo)",
+      "Acuario": "Phoebe (la más alternativa y fuera de lo común del grupo)",
+      "Piscis": "Joey (soñador, un poco despistado y con el corazón gigante)"
+    }
+  },
+  {
+    "id": 45,
+    "titulo": "Qué tipo de café de la mañanaserías",
+    "categoria": "gastronomia",
+    "resultados": {
+      "Aries": "Café solo bien cargado (fuerte, directo y te despierta de golpe)",
+      "Tauro": "Café con leche cremoso (suave, reconfortante y con la temperatura justa)",
+      "Géminis": "Café con leche y dos de azúcar (cambiás el sabor según tu humor)",
+      "Cáncer": "Café con leche con espuma y canela (mimado, cálido y con un toque hogareño)",
+      "Leo": "Café con crema, sirope y toppings (exótico, vistoso y digno de una foto)",
+      "Virgo": "Café con leche descremado sin azúcar (calculado, prolijo y consciente)",
+      "Libra": "Café con leche a temperatura ambiente (buscando el equilibrio perfecto de temperatura)",
+      "Escorpio": "Café doble con poco azúcar (intenso, misterioso y para los que no se andan con vueltas)",
+      "Sagitario": "Café con leche grande para llevar y tomar en la calle (aventurero, en movimiento)",
+      "Capricornio": "Café solo amargo para rendir en el trabajo (productivo, sin rodeos)",
+      "Acuario": "Café con leche de almendras (original, diferente y poco convencional)",
+      "Piscis": "Café con leche con mucho dulce de leche (reconfortante, nostálgico y dulce)"
+    }
+  },
+  {
+    "id": 46,
+    "titulo": "Qué frase típica del fútbol argentino eres",
+    "categoria": "deporte",
+    "resultados": {
+      "Aries": "'Pateá, patea, patea' (impulsivo, directo y sin miedo a arriesgar)",
+      "Tauro": "'Vamos, vamos, todavía queda tiempo' (persistente, terco y no se rinde fácilmente)",
+      "Géminis": "'No es offside, no es offside' (cuestiona todo y discute hasta el final)",
+      "Cáncer": "'Hagan fuerza, gente, que se puede' (emocional, unido al equipo y al público)",
+      "Leo": "'¡Vamos Argentina!' (sentimiento de grandeza y orgullo nacional)",
+      "Virgo": "'La jugada no está bien elaborada' (análisis táctico y detallado)",
+      "Libra": "'No hay que ser tan agresivos, hay que jugar mejor' (busca el equilibrio y la fair play)",
+      "Escorpio": "'Pinchalo, pinchalo, no lo dejés respirar' (intenso, agresivo y doesn't give up)",
+      "Sagitario": "'¡Este equipo es una máquina!' (entusiasmo desmedido y optimismo total)",
+      "Capricornio": "'Con un poquito más de esfuerzo llegamos' (trabajo duro y determinación)",
+      "Acuario": "'Este partido va a cambiar la historia' (visión futurista y revolucionaria)",
+      "Piscis": "'Sentí la camiseta, sentí la hinchada' (emocional, espiritual y con conexión al equipo)"
+    }
+  },
+  {
+    "id": 47,
+    "titulo": "Qué tipo de asistente virtual serías",
+    "categoria": "tecnologia",
+    "resultados": {
+      "Aries": "Siri (rápida, directa y a veces un poco impaciente)",
+      "Tauro": "Alexa (te pone música para relajarte y te da información del clima)",
+      "Géminis": "Google Assistant (lo podés usar para cualquier cosa y cambia según tu necesidad)",
+      "Cáncer": "Siri (te recuerda llamar a tu mamá y te da consejos emocionales)",
+      "Leo": "Alexa (le pedís que suba el volumen y te habla con voz fuerte y clara)",
+      "Virgo": "Google Assistant (te organiza tu agenda y te recuerda todo con precisión)",
+      "Libra": "Siri (busca opciones equilibradas y te da respuestas justas)",
+      "Escorpio": "Alexa (tiene respuestas inesperadas y a veces te sorprende con datos curiosos)",
+      "Sagitario": "Google Assistant (te da información de viajes y lugares para explorar)",
+      "Capricornio": "Siri (te organiza tus tareas y te ayuda a ser más productivo)",
+      "Acuario": "Alexa (te da información sobre temas originales y fuera de lo común)",
+      "Piscis": "Google Assistant (tiene respuestas intuitivas y a veces parece entender tus emociones)"
+    }
+  },
+  {
+    "id": 48,
+    "titulo": "Qué personaje de The Office serías",
+    "categoria": "series",
+    "resultados": {
+      "Aries": "Michael Scott (el líder impulsivo que ama ser el centro de atención)",
+      "Tauro": "Stanley (tranquilo, disfruta de su café y no se complica)",
+      "Géminis": "Dwight Schrute (raro, intenso y con mil opiniones sobre todo)",
+      "Cáncer": "Pam Beesly (sensible, empática y fiel a sus amigos)",
+      "Leo": "Dwight Schrute (quiere ser el mejor, el más respetado y el más importante)",
+      "Virgo": "Angela Martin (obsesiva, crítica y con todo bajo control)",
+      "Libra": "Jim Halpert (tranquilo, busca el equilibrio y hace bromas para relajar el ambiente)",
+      "Escorpio": "Toby Flenderson (el oscuro, mysterious y siempre en segundo plano)",
+      "Sagitario": "Ryan Howard (el ambicioso que busca expandirse y probar cosas nuevas)",
+      "Capricornio": "Oscar Martinez (calculador, inteligente y siempre tiene la razón)",
+      "Acuario": "Kevin Malone (peculiar, despistado y con una visión única del mundo)",
+      "Piscis": "Phyllis Lapin-Vance (sensible, cariñosa y un poco soñadora)"
+    }
+  },
+  {
+    "id": 49,
+    "titulo": "Qué tipo de influencer serías",
+    "categoria": "redes-sociales",
+    "resultados": {
+      "Aries": "El influencer de viajes que se tira en bungee jumping sin pensarlo",
+      "Tauro": "El influencer de food porn que muestra sus platos con detalle",
+      "Géminis": "El influencer lifestyle que habla de todo un poco",
+      "Cáncer": "El influencer de hogar que te hace sentir en paz",
+      "Leo": "El influencer de moda que marca tendencia",
+      "Virgo": "El influencer de productividad que te organiza la vida",
+      "Libra": "El influencer de viajes que busca el equilibrio perfecto en cada destino",
+      "Escorpio": "El influencer misterioso que solo muestra partes de su vida",
+      "Sagitario": "El influencer de aventura que siempre está en movimiento",
+      "Capricornio": "El influencer de finanzas que te ayuda a ahorrar",
+      "Acuario": "El influencer de estilo de vida alternativo que muestra su mundo único",
+      "Piscis": "El influencer de arte que te inspira con su creatividad"
+    }
+  },
+  {
+    "id": 50,
+    "titulo": "Qué fase del amor eres",
+    "categoria": "relaciones",
+    "resultados": {
+      "Aries": "El amor apasionado que se enamora de golpe",
+      "Tauro": "El amor estable que busca seguridad y confort",
+      "Géminis": "El amor versátil que se adapta a cualquier situación",
+      "Cáncer": "El amor romántico que sueña con el cuento de hadas",
+      "Leo": "El amor dramático que busca la atención",
+      "Virgo": "El amor práctico que analiza cada detalle",
+      "Libra": "El amor equilibrado que busca la armonía",
+      "Escorpio": "El amor intenso que siente profundamente",
+      "Sagitario": "El amor aventurero que busca explorar",
+      "Capricornio": "El amor comprometido que busca estabilidad",
+      "Acuario": "El amor libre que valora la independencia",
+      "Piscis": "El amor soñador que busca la conexión espiritual"
+    }
+  }
+]
